@@ -78,3 +78,6 @@ Revision: v1 -> v2 (real revision after first write): added the
 make.fun-name guard in validate() and expanded the candidate table
 in the header comments with head-to-head verdicts; all checks
 re-run after the revision and the scores above are the new scores.
+
+Submitted commit: ff1e42d4318ac6d4eb15ad8098fd41e39a41381b
+Repo: https://github.com/rohanajesika/one-line-slogan (public, created 2026-12-02T18:34:53Z, after opening 2026-12-02T16:27:20Z)
